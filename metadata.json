@@ -1,0 +1,8 @@
+{
+  "name": "Remix ANDRIODE MUSIC PLAYER BS",
+  "description": "Low-overhead Windows desktop music player prototype with SQLite library indexing and offline LRC lyric synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
